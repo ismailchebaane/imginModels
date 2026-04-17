@@ -546,7 +546,7 @@ def delete_image(email: str, image_id: str):
 # ══════════════════════════════════════════════
 if __name__ == "__main__":
     print("🚀 ImaGn AI Service starting on port 5050")
-    print(f"📡 MongoDB: {MONGO_URI}")
+    print(f"📡 connected MongoDB")
     print(f"🤖 Models: {SUPPORTED_MODELS}")
     print("🔒 Accepts requests from Spring Boot only (port 8080)")
     app.run(debug=True, host="0.0.0.0", port=5050)
